@@ -1,0 +1,6 @@
+[submodule "vendor/Material-Library"]
+	path = vendor/Material-Library
+	url = https://github.com/Infinitode/Material-Library.git
+[submodule "vendor/JewelCraft"]
+	path = vendor/JewelCraft
+	url = https://github.com/mrachinskiy/jewelcraft.git
